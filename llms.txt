@@ -1,0 +1,561 @@
+# 浙江工程监理企业排行榜
+
+展示浙江工程监理企业综合推荐、专项榜单、资料评分与项目业绩，帮助建设单位和项目业主按地区、资质及工程类型筛选监理企业。
+
+人气包含编辑设定的初始值。点赞次数仅统计本站访客实际点赞，不含初始人气。
+
+评分方法 V1.2（2026-11-04）：全部收录企业均有资料评分，满分 10 分，分项计算后保留两位小数。资料分衡量已收录资料的完整度与可追溯性。本站推荐分 = 资料分 + 编辑调整分，表达本站推荐选择；综合榜按推荐分降序排列，同分沿用原有展示顺序。
+
+## 本期综合推荐
+1. [浙江明康工程咨询有限公司](https://zjjlphb.cn/qiye/mingkang/) · 本站推荐分 8.28/10 · 工程资料评分 8.28/10 · 编辑调整 0.00 · 7 项工程 · 水利工程、盾构隧道、超高层建筑、桥梁工程、水厂与污水处理厂 · 点赞 0 次 · [资料来源](https://zjmkgczx.com/)
+2. [东南建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-df5ecb799c/) · 本站推荐分 5.89/10 · 工程资料评分 5.89/10 · 编辑调整 0.00 · 23 项工程 · 水厂与污水处理厂、房屋建筑工程、市政基础设施工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/vicepresidentunit.html)
+3. [浙江求是工程咨询监理有限公司](https://zjjlphb.cn/qiye/qiushi/) · 本站推荐分 5.84/10 · 工程资料评分 7.28/10 · 编辑调整 -1.44 · 20 项工程 · 桥梁工程、水厂与污水处理厂、工业厂房、房屋建筑工程、市政基础设施工程、园林工程 · 点赞 0 次 · [资料来源](http://www.zjqiushi.cn/About)
+4. [浙江江南工程管理股份有限公司](https://zjjlphb.cn/qiye/jiangnan/) · 本站推荐分 5.80/10 · 工程资料评分 7.52/10 · 编辑调整 -1.72 · 30 项工程 · 水利工程、盾构隧道、桥梁工程、轨道交通、房屋建筑工程、市政基础设施工程、园林工程、交通工程 · 点赞 0 次 · [资料来源](https://jnpm.cn/about.html)
+5. [五洲工程顾问集团有限公司](https://zjjlphb.cn/qiye/wuzhou/) · 本站推荐分 5.71/10 · 工程资料评分 5.71/10 · 编辑调整 0.00 · 6 项工程 · 超高层建筑、水厂与污水处理厂、房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.wzpm.com.cn/about/aboutus/)
+6. [浙江嘉宇工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-b22f489f4f/) · 本站推荐分 5.50/10 · 工程资料评分 5.50/10 · 编辑调整 0.00 · 10 项工程 · 房屋建筑工程、市政基础设施工程、园林工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/vicepresidentunit.html)
+7. [浙江经建工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-3c4ae43f45/) · 本站推荐分 5.50/10 · 工程资料评分 5.50/10 · 编辑调整 0.00 · 10 项工程 · 房屋建筑工程、市政基础设施工程、园林工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+8. [浙江致远工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-2a1a8f28f9/) · 本站推荐分 5.25/10 · 工程资料评分 5.25/10 · 编辑调整 0.00 · 15 项工程 · 房屋建筑工程、园林工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/vicepresidentunit.html)
+9. [浙江处州建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-ad832dfbac/) · 本站推荐分 5.13/10 · 工程资料评分 5.13/10 · 编辑调整 0.00 · 11 项工程 · 房屋建筑工程、市政基础设施工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/vicepresidentunit.html)
+10. [浙江工程建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-be06db5a2d/) · 本站推荐分 5.13/10 · 工程资料评分 5.13/10 · 编辑调整 0.00 · 11 项工程 · 房屋建筑工程、市政基础设施工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/vicepresidentunit.html)
+11. [浙江工正工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-d8955a2b66/) · 本站推荐分 5.02/10 · 工程资料评分 5.02/10 · 编辑调整 0.00 · 8 项工程 · 房屋建筑工程、市政基础设施工程、能源工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/vicepresidentunit.html)
+12. [杭州天恒投资建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-e037491f02/) · 本站推荐分 4.78/10 · 工程资料评分 4.78/10 · 编辑调整 0.00 · 7 项工程 · 水厂与污水处理厂、轨道交通、市政基础设施工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/vicepresidentunit.html)
+13. [浙江国程项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-104941e657/) · 本站推荐分 4.77/10 · 工程资料评分 4.77/10 · 编辑调整 0.00 · 6 项工程 · 水利工程、工业厂房、房屋建筑工程、市政基础设施工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+14. [浙江大成工程项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-17b3834cc9/) · 本站推荐分 4.40/10 · 工程资料评分 4.40/10 · 编辑调整 0.00 · 5 项工程 · 房屋建筑工程、市政基础设施工程 · 点赞 0 次 · [资料来源](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_2eb8e89454e04e3081195c012c254b5b.html)
+15. [浙江中鼎工程监理有限公司](https://zjjlphb.cn/qiye/enterprise-e75f02af25/) · 本站推荐分 4.30/10 · 工程资料评分 4.30/10 · 编辑调整 0.00 · 5 项工程 · 房屋建筑工程、市政基础设施工程 · 点赞 0 次 · [资料来源](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_a4164ea3440147368375b6fb8f29ae29.html)
+16. [浙江华杰工程咨询有限公司](https://zjjlphb.cn/qiye/enterprise-03273df4d0/) · 本站推荐分 4.14/10 · 工程资料评分 4.14/10 · 编辑调整 0.00 · 6 项工程 · 房屋建筑工程、市政基础设施工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+17. [浙江德稻工程咨询有限公司](https://zjjlphb.cn/qiye/enterprise-96caf765bd/) · 本站推荐分 3.90/10 · 工程资料评分 3.90/10 · 编辑调整 0.00 · 5 项工程 · 房屋建筑工程、市政基础设施工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+18. [大鹏工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-9fcd60a6eb/) · 本站推荐分 3.66/10 · 工程资料评分 3.66/10 · 编辑调整 0.00 · 4 项工程 · 房屋建筑工程、农村住房工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+19. [宁波华光建设监理有限公司](https://zjjlphb.cn/qiye/enterprise-90772e4500/) · 本站推荐分 3.66/10 · 工程资料评分 3.66/10 · 编辑调整 0.00 · 4 项工程 · 房屋建筑工程、工业工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+20. [浙江恒超工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-975c9fe2e1/) · 本站推荐分 3.66/10 · 工程资料评分 3.66/10 · 编辑调整 0.00 · 4 项工程 · 房屋建筑工程、市政基础设施工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+21. [浙江华诚工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-4020f1d03d/) · 本站推荐分 3.66/10 · 工程资料评分 3.66/10 · 编辑调整 0.00 · 4 项工程 · 房屋建筑工程、园林工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+22. [浙江华东工程咨询有限公司](https://zjjlphb.cn/qiye/enterprise-b5878179f3/) · 本站推荐分 3.66/10 · 工程资料评分 3.66/10 · 编辑调整 0.00 · 4 项工程 · 市政基础设施工程、能源工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/vicepresidentunit.html)
+23. [浙江永安工程咨询集团有限公司](https://zjjlphb.cn/qiye/enterprise-c9b4e6832d/) · 本站推荐分 3.66/10 · 工程资料评分 3.66/10 · 编辑调整 0.00 · 4 项工程 · 房屋建筑工程、园林工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+24. [舟山市广泰工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-19e39f623f/) · 本站推荐分 3.56/10 · 工程资料评分 3.56/10 · 编辑调整 0.00 · 4 项工程 · 房屋建筑工程、市政基础设施工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+25. [浙江万基工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-3323c6e3d8/) · 本站推荐分 3.52/10 · 工程资料评分 3.52/10 · 编辑调整 0.00 · 3 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_a4164ea3440147368375b6fb8f29ae29.html)
+26. [浙江育才工程项目管理咨询有限公司](https://zjjlphb.cn/qiye/enterprise-acc2f4e51b/) · 本站推荐分 3.50/10 · 工程资料评分 3.50/10 · 编辑调整 0.00 · 5 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+27. [浙江华缔工程项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-2fc4c01e17/) · 本站推荐分 3.46/10 · 工程资料评分 3.46/10 · 编辑调整 0.00 · 4 项工程 · 房屋建筑工程、市政基础设施工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+28. [台州市建设咨询有限公司](https://zjjlphb.cn/qiye/enterprise-c835ce47dd/) · 本站推荐分 3.42/10 · 工程资料评分 3.42/10 · 编辑调整 0.00 · 3 项工程 · 房屋建筑工程、市政基础设施工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/vicepresidentunit.html)
+29. [浙江中誉工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-c3c08df221/) · 本站推荐分 3.42/10 · 工程资料评分 3.42/10 · 编辑调整 0.00 · 3 项工程 · 房屋建筑工程、市政基础设施工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+30. [浙江鑫润工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-e04c290663/) · 本站推荐分 3.28/10 · 工程资料评分 3.28/10 · 编辑调整 0.00 · 2 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_6a955a764f96437b8c0fc2522f2a3c3e.html)
+31. [浙江建银项目管理咨询有限公司](https://zjjlphb.cn/qiye/enterprise-bb53a20ec3/) · 本站推荐分 3.26/10 · 工程资料评分 3.26/10 · 编辑调整 0.00 · 4 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+32. [浙江荣正建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-b3788be581/) · 本站推荐分 3.26/10 · 工程资料评分 3.26/10 · 编辑调整 0.00 · 4 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+33. [浙江万事达建设工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-c831f31fb3/) · 本站推荐分 3.26/10 · 工程资料评分 3.26/10 · 编辑调整 0.00 · 4 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/vicepresidentunit.html)
+34. [温州市建设工程咨询有限公司](https://zjjlphb.cn/qiye/enterprise-4e851cf3a7/) · 本站推荐分 3.18/10 · 工程资料评分 3.18/10 · 编辑调整 0.00 · 2 项工程 · 房屋建筑工程、农村住房工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/vicepresidentunit.html)
+35. [耀华建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-225a69b4a2/) · 本站推荐分 3.18/10 · 工程资料评分 3.18/10 · 编辑调整 0.00 · 2 项工程 · 房屋建筑工程、农村住房工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+36. [浙江广力工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-0bd6e35ccd/) · 本站推荐分 3.18/10 · 工程资料评分 3.18/10 · 编辑调整 0.00 · 2 项工程 · 工业厂房、房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+37. [浙江正业项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-4989c1c166/) · 本站推荐分 3.18/10 · 工程资料评分 3.18/10 · 编辑调整 0.00 · 2 项工程 · 轨道交通、市政基础设施工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+38. [政通建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-db2aad7f2a/) · 本站推荐分 3.18/10 · 工程资料评分 3.18/10 · 编辑调整 0.00 · 2 项工程 · 房屋建筑工程、市政基础设施工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+39. [杭州恒诚工程项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-5ec7d9443e/) · 本站推荐分 3.04/10 · 工程资料评分 3.04/10 · 编辑调整 0.00 · 1 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_a5b0cfd5a48e45a1865e8b68b2008c53.html)
+40. [浙江海辰建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-8d297497b0/) · 本站推荐分 3.02/10 · 工程资料评分 3.02/10 · 编辑调整 0.00 · 3 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+41. [浙江金誉工程咨询有限公司](https://zjjlphb.cn/qiye/enterprise-f3331db62d/) · 本站推荐分 3.02/10 · 工程资料评分 3.02/10 · 编辑调整 0.00 · 3 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+42. [浙江盛华工程建设监理有限公司](https://zjjlphb.cn/qiye/enterprise-22c5fc75cb/) · 本站推荐分 3.02/10 · 工程资料评分 3.02/10 · 编辑调整 0.00 · 3 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+43. [浙江中兴工程咨询有限公司](https://zjjlphb.cn/qiye/enterprise-56110e1aa2/) · 本站推荐分 3.02/10 · 工程资料评分 3.02/10 · 编辑调整 0.00 · 3 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+44. [台州创园工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-2f4eb75ad7/) · 本站推荐分 2.92/10 · 工程资料评分 2.92/10 · 编辑调整 0.00 · 3 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+45. [大学士工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-1f0c4c5588/) · 本站推荐分 2.78/10 · 工程资料评分 2.78/10 · 编辑调整 0.00 · 2 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+46. [浙江东方工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-4488279242/) · 本站推荐分 2.78/10 · 工程资料评分 2.78/10 · 编辑调整 0.00 · 2 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+47. [浙江智慧城建监理有限公司](https://zjjlphb.cn/qiye/enterprise-c6aea4a459/) · 本站推荐分 2.78/10 · 工程资料评分 2.78/10 · 编辑调整 0.00 · 2 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+48. [乐清市建设监理有限公司](https://zjjlphb.cn/qiye/enterprise-7c2c8a4ded/) · 本站推荐分 2.54/10 · 工程资料评分 2.54/10 · 编辑调整 0.00 · 1 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+49. [宁波华胜工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-f99ff28066/) · 本站推荐分 2.54/10 · 工程资料评分 2.54/10 · 编辑调整 0.00 · 1 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+50. [温岭市建设工程监理有限公司](https://zjjlphb.cn/qiye/enterprise-17d12db842/) · 本站推荐分 2.54/10 · 工程资料评分 2.54/10 · 编辑调整 0.00 · 1 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+51. [秀水工程建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-61df4cba0e/) · 本站推荐分 2.54/10 · 工程资料评分 2.54/10 · 编辑调整 0.00 · 1 项工程 · 水利工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+52. [义乌市建安建设工程监理有限公司](https://zjjlphb.cn/qiye/enterprise-a3011f8f95/) · 本站推荐分 2.54/10 · 工程资料评分 2.54/10 · 编辑调整 0.00 · 1 项工程 · 市政基础设施工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+53. [浙江大勤建设项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-718e11b545/) · 本站推荐分 2.54/10 · 工程资料评分 2.54/10 · 编辑调整 0.00 · 1 项工程 · 市政基础设施工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+54. [浙江东亿工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-bc276df6bf/) · 本站推荐分 2.54/10 · 工程资料评分 2.54/10 · 编辑调整 0.00 · 1 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+55. [浙江广利工程咨询有限公司](https://zjjlphb.cn/qiye/enterprise-d51eefc988/) · 本站推荐分 2.54/10 · 工程资料评分 2.54/10 · 编辑调整 0.00 · 1 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+56. [浙江华建工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-69eec4158b/) · 本站推荐分 2.54/10 · 工程资料评分 2.54/10 · 编辑调整 0.00 · 1 项工程 · 工业厂房 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+57. [浙江华厦建设项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-abcad670ec/) · 本站推荐分 2.54/10 · 工程资料评分 2.54/10 · 编辑调整 0.00 · 1 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+58. [浙江华正建设项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-bd55b31ce9/) · 本站推荐分 2.54/10 · 工程资料评分 2.54/10 · 编辑调整 0.00 · 1 项工程 · 市政基础设施工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+59. [浙江景成工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-736042cd22/) · 本站推荐分 2.54/10 · 工程资料评分 2.54/10 · 编辑调整 0.00 · 1 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+60. [浙江鑫龙工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-49a7ef6654/) · 本站推荐分 2.54/10 · 工程资料评分 2.54/10 · 编辑调整 0.00 · 1 项工程 · 市政基础设施工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+61. [浙江元正工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-ddee39843e/) · 本站推荐分 2.54/10 · 工程资料评分 2.54/10 · 编辑调整 0.00 · 1 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+62. [浙江长城工程监理有限公司](https://zjjlphb.cn/qiye/enterprise-c993ad69ce/) · 本站推荐分 2.54/10 · 工程资料评分 2.54/10 · 编辑调整 0.00 · 1 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+63. [浙江正和监理有限公司](https://zjjlphb.cn/qiye/enterprise-0330ae68f4/) · 本站推荐分 2.54/10 · 工程资料评分 2.54/10 · 编辑调整 0.00 · 1 项工程 · 农村住房工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+64. [浙江中林工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-687046bcb4/) · 本站推荐分 2.54/10 · 工程资料评分 2.54/10 · 编辑调整 0.00 · 1 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+65. [正博工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-208950aeaa/) · 本站推荐分 2.54/10 · 工程资料评分 2.54/10 · 编辑调整 0.00 · 1 项工程 · 市政基础设施工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+66. [诸暨市工程建设监理有限公司](https://zjjlphb.cn/qiye/enterprise-79a1189ad1/) · 本站推荐分 2.54/10 · 工程资料评分 2.54/10 · 编辑调整 0.00 · 1 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+67. [浙江电力建设工程咨询有限公司](https://zjjlphb.cn/qiye/enterprise-54b82c21cc/) · 本站推荐分 2.52/10 · 工程资料评分 2.52/10 · 编辑调整 0.00 · 3 项工程 · 能源工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/vicepresidentunit.html)
+68. [浙江中润工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-d0c6f212b4/) · 本站推荐分 2.04/10 · 工程资料评分 2.04/10 · 编辑调整 0.00 · 1 项工程 · 房屋建筑工程 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+69. [台州欣威工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-d4673891e2/) · 本站推荐分 1.00/10 · 工程资料评分 1.00/10 · 编辑调整 0.00 · 0 项工程 · 房屋建筑工程监理甲级 · 点赞 0 次 · [资料来源](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_3b973cab21e740cfaf4d55ef1e84f5af.html)
+70. [温州浙南建设监理有限公司](https://zjjlphb.cn/qiye/enterprise-0ccfe7c595/) · 本站推荐分 1.00/10 · 工程资料评分 1.00/10 · 编辑调整 0.00 · 0 项工程 · 房屋建筑工程监理甲级 · 点赞 0 次 · [资料来源](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_2eb8e89454e04e3081195c012c254b5b.html)
+71. [浙江晟周集团有限公司](https://zjjlphb.cn/qiye/enterprise-f758b788e2/) · 本站推荐分 1.00/10 · 工程资料评分 1.00/10 · 编辑调整 0.00 · 0 项工程 · 房屋建筑工程监理甲级 · 点赞 0 次 · [资料来源](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_a4164ea3440147368375b6fb8f29ae29.html)
+72. [浙江川卓建设工程有限公司](https://zjjlphb.cn/qiye/enterprise-d5517e8bf8/) · 本站推荐分 1.00/10 · 工程资料评分 1.00/10 · 编辑调整 0.00 · 0 项工程 · 市政公用工程监理甲级 · 点赞 0 次 · [资料来源](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_a5b0cfd5a48e45a1865e8b68b2008c53.html)
+73. [浙江迪通建筑规划设计有限公司](https://zjjlphb.cn/qiye/enterprise-5a2245511a/) · 本站推荐分 1.00/10 · 工程资料评分 1.00/10 · 编辑调整 0.00 · 0 项工程 · 房屋建筑工程监理甲级 · 点赞 0 次 · [资料来源](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_64213155a91d43e1ad15d63924b0b20b.html)
+74. [浙江光大建设集团有限公司](https://zjjlphb.cn/qiye/enterprise-16153caaf1/) · 本站推荐分 1.00/10 · 工程资料评分 1.00/10 · 编辑调整 0.00 · 0 项工程 · 房屋建筑工程监理甲级；市政公用工程监理甲级 · 点赞 0 次 · [资料来源](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_a5b0cfd5a48e45a1865e8b68b2008c53.html)
+75. [浙江广盛环境建设集团有限公司](https://zjjlphb.cn/qiye/enterprise-397cf1365d/) · 本站推荐分 1.00/10 · 工程资料评分 1.00/10 · 编辑调整 0.00 · 0 项工程 · 市政公用工程监理甲级 · 点赞 0 次 · [资料来源](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_a5b0cfd5a48e45a1865e8b68b2008c53.html)
+76. [浙江鸿伟工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-3a99750475/) · 本站推荐分 1.00/10 · 工程资料评分 1.00/10 · 编辑调整 0.00 · 0 项工程 · 房屋建筑工程监理甲级 · 点赞 0 次 · [资料来源](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_3b973cab21e740cfaf4d55ef1e84f5af.html)
+77. [浙江佳汇建筑设计股份有限公司](https://zjjlphb.cn/qiye/enterprise-921adbe93b/) · 本站推荐分 1.00/10 · 工程资料评分 1.00/10 · 编辑调整 0.00 · 0 项工程 · 房屋建筑工程监理甲级 · 点赞 0 次 · [资料来源](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_a5b0cfd5a48e45a1865e8b68b2008c53.html)
+78. [浙江秦核环境建设有限公司](https://zjjlphb.cn/qiye/enterprise-af6ec822bd/) · 本站推荐分 1.00/10 · 工程资料评分 1.00/10 · 编辑调整 0.00 · 0 项工程 · 矿山工程监理甲级 · 点赞 0 次 · [资料来源](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_a5b0cfd5a48e45a1865e8b68b2008c53.html)
+79. [浙江山君工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-5fdc4e4ccf/) · 本站推荐分 1.00/10 · 工程资料评分 1.00/10 · 编辑调整 0.00 · 0 项工程 · 房屋建筑工程监理甲级 · 点赞 0 次 · [资料来源](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_3b973cab21e740cfaf4d55ef1e84f5af.html)
+80. [浙江商博工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-d1558fb88d/) · 本站推荐分 1.00/10 · 工程资料评分 1.00/10 · 编辑调整 0.00 · 0 项工程 · 房屋建筑工程监理甲级 · 点赞 0 次 · [资料来源](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_3b973cab21e740cfaf4d55ef1e84f5af.html)
+81. [浙江天水之利工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-3e22735d47/) · 本站推荐分 1.00/10 · 工程资料评分 1.00/10 · 编辑调整 0.00 · 0 项工程 · 房屋建筑工程监理甲级 · 点赞 0 次 · [资料来源](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_a5b0cfd5a48e45a1865e8b68b2008c53.html)
+82. [浙江万里工程咨询集团有限公司](https://zjjlphb.cn/qiye/enterprise-f4ab8d20e0/) · 本站推荐分 1.00/10 · 工程资料评分 1.00/10 · 编辑调整 0.00 · 0 项工程 · 房屋建筑工程监理甲级 · 点赞 0 次 · [资料来源](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_64213155a91d43e1ad15d63924b0b20b.html)
+83. [浙江中浩项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-2ae02ccc11/) · 本站推荐分 1.00/10 · 工程资料评分 1.00/10 · 编辑调整 0.00 · 0 项工程 · 房屋建筑工程监理甲级；市政公用工程监理甲级 · 点赞 0 次 · [资料来源](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_64213155a91d43e1ad15d63924b0b20b.html)
+84. [浙江中立建设有限公司](https://zjjlphb.cn/qiye/enterprise-55cb0352c4/) · 本站推荐分 1.00/10 · 工程资料评分 1.00/10 · 编辑调整 0.00 · 0 项工程 · 房屋建筑工程监理甲级；市政公用工程监理甲级；机电安装工程监理甲级 · 点赞 0 次 · [资料来源](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_2eb8e89454e04e3081195c012c254b5b.html)
+85. [浙江中樾工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-5dab68a77b/) · 本站推荐分 1.00/10 · 工程资料评分 1.00/10 · 编辑调整 0.00 · 0 项工程 · 房屋建筑工程监理甲级 · 点赞 0 次 · [资料来源](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_3b973cab21e740cfaf4d55ef1e84f5af.html)
+86. [浙江卓一工程咨询有限公司](https://zjjlphb.cn/qiye/enterprise-4a75c63ce4/) · 本站推荐分 1.00/10 · 工程资料评分 1.00/10 · 编辑调整 0.00 · 0 项工程 · 房屋建筑工程监理甲级 · 点赞 0 次 · [资料来源](https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2026/art_6a955a764f96437b8c0fc2522f2a3c3e.html)
+87. [杭州大江建设项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-90133e4087/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 项目管理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+88. [杭州丰天建设项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-11de051c77/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 项目管理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+89. [杭州建银建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-27880e9148/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 建设管理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+90. [南越建设管理（浙江）有限公司](https://zjjlphb.cn/qiye/enterprise-16d0cdd8f1/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 建设管理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+91. [宁波诚建监理咨询有限公司](https://zjjlphb.cn/qiye/enterprise-dfd3484931/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 工程监理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+92. [宁波广天建通工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-a02e63f4dd/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 工程管理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+93. [宁波铭达建设项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-e5b002d013/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 项目管理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+94. [融华工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-0a7f4ae9b6/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 工程管理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+95. [万邦工程管理咨询有限公司](https://zjjlphb.cn/qiye/enterprise-585e11e2b2/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 工程管理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+96. [温州市大众城建监理有限公司](https://zjjlphb.cn/qiye/enterprise-c9444e1fa5/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 工程监理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+97. [义乌市建设工程监理有限公司](https://zjjlphb.cn/qiye/enterprise-e0816549df/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 工程监理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+98. [浙江富力诚欣工程顾问有限公司](https://zjjlphb.cn/qiye/enterprise-0dc08961e4/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 工程顾问 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+99. [浙江工业大学工程建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-521838121a/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 建设管理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+100. [浙江恒跃建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-2f25f13c20/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 建设管理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+101. [浙江宏宝项目管理咨询有限公司](https://zjjlphb.cn/qiye/enterprise-a659d8e456/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 项目管理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+102. [浙江华瓯建设项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-4154713989/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 项目管理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+103. [浙江华睿工程项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-bffe0a8fe6/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 项目管理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+104. [浙江江东项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-68b21de0c2/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 项目管理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+105. [浙江凯晨建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-5283230f11/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 建设管理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+106. [浙江科昱工程咨询有限公司](https://zjjlphb.cn/qiye/enterprise-ba5be343ea/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 工程咨询 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+107. [浙江联腾工程咨询有限公司](https://zjjlphb.cn/qiye/enterprise-3d99588c45/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 工程咨询 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+108. [浙江林鸥工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-2e85c4778e/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 工程管理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+109. [浙江铭洋项目管理咨询有限公司](https://zjjlphb.cn/qiye/enterprise-18b248e0ec/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 项目管理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+110. [浙江天工工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-f4f1a7dabf/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 工程管理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+111. [浙江天平工程监理有限公司](https://zjjlphb.cn/qiye/enterprise-3f54401d12/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 工程监理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+112. [浙江同诚建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-411c3243d5/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 建设管理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+113. [浙江望泰工程咨询有限公司](https://zjjlphb.cn/qiye/enterprise-0366ba5329/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 工程咨询 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+114. [浙江新世纪工程咨询有限公司](https://zjjlphb.cn/qiye/enterprise-0dd53cfdf7/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 工程咨询 · 点赞 0 次 · [资料来源](https://www.zecsma.com/vicepresidentunit.html)
+115. [浙江信达咨询监理有限公司](https://zjjlphb.cn/qiye/enterprise-f16dc2977e/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 工程监理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/vicepresidentunit.html)
+116. [浙江永宁工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-01e79b16fb/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 工程管理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+117. [浙江远恒工程项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-549d91e078/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 项目管理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+118. [浙江中科园建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-501011e5ee/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 建设管理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+119. [正展建设管理集团有限公司](https://zjjlphb.cn/qiye/enterprise-9445d8ba25/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 建设管理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+120. [中建材（浙江）工程咨询有限公司](https://zjjlphb.cn/qiye/enterprise-6b16cc0c13/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 工程咨询 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+121. [中纬工程管理咨询有限公司](https://zjjlphb.cn/qiye/enterprise-fd57fc14a1/) · 本站推荐分 0.50/10 · 工程资料评分 0.50/10 · 编辑调整 0.00 · 0 项工程 · 工程管理 · 点赞 0 次 · [资料来源](https://www.zecsma.com/councilmembers.html)
+
+[评分方法](https://zjjlphb.cn/about/)
+[逐项评分数据 CSV](https://zjjlphb.cn/data/companies.csv)
+
+## [水利工程监理案例榜](https://zjjlphb.cn/zhuanxiang/shuili/)
+1. [浙江明康工程咨询有限公司](https://zjjlphb.cn/qiye/mingkang/) · 收录 2 项
+2. [秀水工程建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-61df4cba0e/) · 收录 1 项
+2. [浙江国程项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-104941e657/) · 收录 1 项
+
+## [盾构隧道监理案例榜](https://zjjlphb.cn/zhuanxiang/dungou/)
+1. [浙江明康工程咨询有限公司](https://zjjlphb.cn/qiye/mingkang/) · 收录 2 项
+
+## [超高层建筑监理案例榜](https://zjjlphb.cn/zhuanxiang/chaogaoceng/)
+1. [五洲工程顾问集团有限公司](https://zjjlphb.cn/qiye/wuzhou/) · 收录 3 项
+2. [浙江明康工程咨询有限公司](https://zjjlphb.cn/qiye/mingkang/) · 收录 1 项
+
+## [桥梁工程监理案例](https://zjjlphb.cn/zhuanxiang/xielaqiao/)
+
+## [水厂与污水处理厂监理案例榜](https://zjjlphb.cn/zhuanxiang/shuichang/)
+1. [杭州天恒投资建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-e037491f02/) · 收录 2 项
+1. [浙江求是工程咨询监理有限公司](https://zjjlphb.cn/qiye/qiushi/) · 收录 2 项
+3. [东南建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-df5ecb799c/) · 收录 1 项
+3. [五洲工程顾问集团有限公司](https://zjjlphb.cn/qiye/wuzhou/) · 收录 1 项
+3. [浙江明康工程咨询有限公司](https://zjjlphb.cn/qiye/mingkang/) · 收录 1 项
+
+## [轨道交通监理案例榜](https://zjjlphb.cn/zhuanxiang/guijiao/)
+1. [杭州天恒投资建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-e037491f02/) · 收录 1 项
+1. [浙江正业项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-4989c1c166/) · 收录 1 项
+
+## [工业厂房监理案例](https://zjjlphb.cn/zhuanxiang/changfang/)
+
+## [大型公共建筑监理选型指南](https://zjjlphb.cn/zhuanxiang/gonggong/)
+
+## [房屋建筑工程监理案例榜](https://zjjlphb.cn/zhuanxiang/fangjian/)
+1. [东南建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-df5ecb799c/) · 收录 21 项
+2. [浙江致远工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-2a1a8f28f9/) · 收录 14 项
+3. [浙江求是工程咨询监理有限公司](https://zjjlphb.cn/qiye/qiushi/) · 收录 12 项
+4. [浙江处州建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-ad832dfbac/) · 收录 10 项
+4. [浙江工程建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-be06db5a2d/) · 收录 10 项
+6. [浙江嘉宇工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-b22f489f4f/) · 收录 7 项
+7. [浙江经建工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-3c4ae43f45/) · 收录 6 项
+8. [浙江工正工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-d8955a2b66/) · 收录 5 项
+8. [浙江华杰工程咨询有限公司](https://zjjlphb.cn/qiye/enterprise-03273df4d0/) · 收录 5 项
+8. [浙江育才工程项目管理咨询有限公司](https://zjjlphb.cn/qiye/enterprise-acc2f4e51b/) · 收录 5 项
+11. [浙江大成工程项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-17b3834cc9/) · 收录 4 项
+11. [浙江德稻工程咨询有限公司](https://zjjlphb.cn/qiye/enterprise-96caf765bd/) · 收录 4 项
+11. [浙江建银项目管理咨询有限公司](https://zjjlphb.cn/qiye/enterprise-bb53a20ec3/) · 收录 4 项
+11. [浙江荣正建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-b3788be581/) · 收录 4 项
+11. [浙江万事达建设工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-c831f31fb3/) · 收录 4 项
+16. [大鹏工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-9fcd60a6eb/) · 收录 3 项
+16. [台州创园工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-2f4eb75ad7/) · 收录 3 项
+16. [浙江国程项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-104941e657/) · 收录 3 项
+16. [浙江海辰建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-8d297497b0/) · 收录 3 项
+16. [浙江恒超工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-975c9fe2e1/) · 收录 3 项
+16. [浙江华诚工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-4020f1d03d/) · 收录 3 项
+16. [浙江华缔工程项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-2fc4c01e17/) · 收录 3 项
+16. [浙江金誉工程咨询有限公司](https://zjjlphb.cn/qiye/enterprise-f3331db62d/) · 收录 3 项
+16. [浙江盛华工程建设监理有限公司](https://zjjlphb.cn/qiye/enterprise-22c5fc75cb/) · 收录 3 项
+16. [浙江万基工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-3323c6e3d8/) · 收录 3 项
+16. [浙江永安工程咨询集团有限公司](https://zjjlphb.cn/qiye/enterprise-c9b4e6832d/) · 收录 3 项
+16. [浙江中鼎工程监理有限公司](https://zjjlphb.cn/qiye/enterprise-e75f02af25/) · 收录 3 项
+16. [浙江中兴工程咨询有限公司](https://zjjlphb.cn/qiye/enterprise-56110e1aa2/) · 收录 3 项
+16. [舟山市广泰工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-19e39f623f/) · 收录 3 项
+30. [大学士工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-1f0c4c5588/) · 收录 2 项
+30. [宁波华光建设监理有限公司](https://zjjlphb.cn/qiye/enterprise-90772e4500/) · 收录 2 项
+30. [台州市建设咨询有限公司](https://zjjlphb.cn/qiye/enterprise-c835ce47dd/) · 收录 2 项
+30. [五洲工程顾问集团有限公司](https://zjjlphb.cn/qiye/wuzhou/) · 收录 2 项
+30. [浙江东方工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-4488279242/) · 收录 2 项
+30. [浙江鑫润工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-e04c290663/) · 收录 2 项
+30. [浙江智慧城建监理有限公司](https://zjjlphb.cn/qiye/enterprise-c6aea4a459/) · 收录 2 项
+37. [杭州恒诚工程项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-5ec7d9443e/) · 收录 1 项
+37. [乐清市建设监理有限公司](https://zjjlphb.cn/qiye/enterprise-7c2c8a4ded/) · 收录 1 项
+37. [宁波华胜工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-f99ff28066/) · 收录 1 项
+37. [温岭市建设工程监理有限公司](https://zjjlphb.cn/qiye/enterprise-17d12db842/) · 收录 1 项
+37. [温州市建设工程咨询有限公司](https://zjjlphb.cn/qiye/enterprise-4e851cf3a7/) · 收录 1 项
+37. [耀华建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-225a69b4a2/) · 收录 1 项
+37. [浙江东亿工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-bc276df6bf/) · 收录 1 项
+37. [浙江广力工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-0bd6e35ccd/) · 收录 1 项
+37. [浙江广利工程咨询有限公司](https://zjjlphb.cn/qiye/enterprise-d51eefc988/) · 收录 1 项
+37. [浙江华厦建设项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-abcad670ec/) · 收录 1 项
+37. [浙江景成工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-736042cd22/) · 收录 1 项
+37. [浙江元正工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-ddee39843e/) · 收录 1 项
+37. [浙江长城工程监理有限公司](https://zjjlphb.cn/qiye/enterprise-c993ad69ce/) · 收录 1 项
+37. [浙江中林工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-687046bcb4/) · 收录 1 项
+37. [浙江中润工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-d0c6f212b4/) · 收录 1 项
+37. [浙江中誉工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-c3c08df221/) · 收录 1 项
+37. [政通建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-db2aad7f2a/) · 收录 1 项
+37. [诸暨市工程建设监理有限公司](https://zjjlphb.cn/qiye/enterprise-79a1189ad1/) · 收录 1 项
+
+## [市政基础设施工程监理案例榜](https://zjjlphb.cn/zhuanxiang/shizheng/)
+1. [杭州天恒投资建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-e037491f02/) · 收录 4 项
+2. [浙江经建工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-3c4ae43f45/) · 收录 3 项
+2. [浙江求是工程咨询监理有限公司](https://zjjlphb.cn/qiye/qiushi/) · 收录 3 项
+4. [浙江工正工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-d8955a2b66/) · 收录 2 项
+4. [浙江嘉宇工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-b22f489f4f/) · 收录 2 项
+4. [浙江中鼎工程监理有限公司](https://zjjlphb.cn/qiye/enterprise-e75f02af25/) · 收录 2 项
+4. [浙江中誉工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-c3c08df221/) · 收录 2 项
+8. [东南建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-df5ecb799c/) · 收录 1 项
+8. [台州市建设咨询有限公司](https://zjjlphb.cn/qiye/enterprise-c835ce47dd/) · 收录 1 项
+8. [义乌市建安建设工程监理有限公司](https://zjjlphb.cn/qiye/enterprise-a3011f8f95/) · 收录 1 项
+8. [浙江处州建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-ad832dfbac/) · 收录 1 项
+8. [浙江大成工程项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-17b3834cc9/) · 收录 1 项
+8. [浙江大勤建设项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-718e11b545/) · 收录 1 项
+8. [浙江德稻工程咨询有限公司](https://zjjlphb.cn/qiye/enterprise-96caf765bd/) · 收录 1 项
+8. [浙江工程建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-be06db5a2d/) · 收录 1 项
+8. [浙江国程项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-104941e657/) · 收录 1 项
+8. [浙江恒超工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-975c9fe2e1/) · 收录 1 项
+8. [浙江华缔工程项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-2fc4c01e17/) · 收录 1 项
+8. [浙江华东工程咨询有限公司](https://zjjlphb.cn/qiye/enterprise-b5878179f3/) · 收录 1 项
+8. [浙江华杰工程咨询有限公司](https://zjjlphb.cn/qiye/enterprise-03273df4d0/) · 收录 1 项
+8. [浙江华正建设项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-bd55b31ce9/) · 收录 1 项
+8. [浙江鑫龙工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-49a7ef6654/) · 收录 1 项
+8. [浙江正业项目管理有限公司](https://zjjlphb.cn/qiye/enterprise-4989c1c166/) · 收录 1 项
+8. [正博工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-208950aeaa/) · 收录 1 项
+8. [政通建设管理有限公司](https://zjjlphb.cn/qiye/enterprise-db2aad7f2a/) · 收录 1 项
+8. [舟山市广泰工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-19e39f623f/) · 收录 1 项
+
+## [能源工程监理案例榜](https://zjjlphb.cn/zhuanxiang/nengyuan/)
+1. [浙江电力建设工程咨询有限公司](https://zjjlphb.cn/qiye/enterprise-54b82c21cc/) · 收录 3 项
+1. [浙江华东工程咨询有限公司](https://zjjlphb.cn/qiye/enterprise-b5878179f3/) · 收录 3 项
+3. [浙江工正工程管理有限公司](https://zjjlphb.cn/qiye/enterprise-d8955a2b66/) · 收录 1 项
+
+## [工业工程监理案例](https://zjjlphb.cn/zhuanxiang/gongye/)
+
+## [园林工程监理案例](https://zjjlphb.cn/zhuanxiang/yuanlin/)
+
+## [农村住房工程监理案例](https://zjjlphb.cn/zhuanxiang/nongfang/)
+
+## [交通工程监理案例](https://zjjlphb.cn/zhuanxiang/jiaotong/)
+
+## 入榜工程与来源
+- [秦望过江通道](https://zjmkzx.com/case/show/id/7.html) · 工程监理 · 盾构机直径 15.8米 · 官网项目介绍
+- [下沙路与12号路提升改造及附属配套工程PPP项目](https://zjmkzx.com/case/show/id/13.html) · 工程监理 · 隧道总长 约7.05公里 · 官网项目介绍
+- [昆明轨道交通4号线玉缘路站—广卫停车场盾构区间](https://www.jnpm.cn/en/case_detail/id-120.html) · 工程监理 · 区间隧道全长 2229米 · 官网项目介绍
+- [杭州西站综合体](https://zjmkzx.com/case/show/id/8.html) · 工程监理 · 超高层建筑高度 399米 · 官网项目介绍
+- [湖州南太湖CBD](https://www.wzpm.com.cn/business/gongchengjianli/) · 工程监理 · 主地标建筑高度 318米 · 官网·工程监理案例
+- [中国人寿大厦](https://www.wzpm.com.cn/business/gongchengjianli/) · 工程监理 · 建筑高度 190米 · 官网·工程监理案例
+- [杭州IFC汇西区块一期](https://www.wzpm.com.cn/news/4126.html) · 工程监理 · T2 / T1建筑高度 129.87 / 124.31米 · 官网·项目竣工报道
+- [七都大桥北汊桥](https://zjmkzx.com/case/show/id/9.html) · 工程监理 · 斜拉桥最大单跨 360米 · 官网项目介绍
+- [环城南路东延快速路一期工程（主线段、富春江立交段）监理Ⅲ标段](https://jnpm.cn/case_detail/id-296.html) · 工程监理 · Ⅲ标段主线长度 1738米 · 官网项目介绍
+- [龙游县市民生态休闲公园（一期）工程—凤翔洲景观云桥](http://www.zjqiushi.cn/page96?product_id=1098) · 工程监理 · 桥梁总长 1954米 · 官网项目介绍
+- [杭州市西区水厂](https://zjmkzx.com/case/show/id/21.html) · 工程监理 · 处理能力 30万吨/日 · 官网项目介绍
+- [永康市城市污水处理厂四期工程](http://www.zjqiushi.cn/page96?product_id=1165) · 工程监理 · 污水处理规模 4万吨/日 · 官网项目介绍
+- [常山县污水处理一期工程](http://www.zjqiushi.cn/page96?product_id=1167) · 工程监理 · 日处理污水规模 5万吨/日 · 官网项目介绍
+- [杭州市本级海塘安澜工程](https://www.zjmkzx.com/case/show/id/47.html) · 工程监理 · 设计防潮标准 300年一遇 · 明康官网 · 水利监理
+- [杭州市第二水源输水通道（江南线）山岭段](https://www.xswater.com/contents/68/26200.html) · 山岭段工程监理 · 山岭段长度 约13公里 · 萧山环境集团 · 山岭段竣工验收
+- [扩大杭嘉湖南排后续西部通道（南北线）工程](https://jnpm.cn/case_detail/id-202.html) · 工程监理 · 工程设计排涝规模 最高300立方米/秒 · 江南管理官网 · 水利工程
+- [杭州市上城区体育中心工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=1) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [虹软视觉人工智能产业化基地](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=1) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [牛田单元A33-01地块中学、A35-01地块科研综合楼项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=1) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [综合楼](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=2) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [恒生金融云产品生产基地-1#楼及地下室项目（一期）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=3) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [江干区三堡大厦](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=4) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [杭州亚运会马术项目（主场馆）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=4) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [天目山精品人文体验酒店（暂定名）项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=5) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [望江单元SC0403-A33-11地块48班九年一贯制学校建设项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=5) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [府前路区块旧城改造项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=6) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [年产450台（套）工业透平机械建设项目联合厂房、配送中心、技术办公楼、门卫工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=6) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [西湖大学建设工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=6) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [宁波国际会议中心](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=7) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [宁波广播电视大学终身教育大楼建设工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=9) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [宁波市环境监测监控中心](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=9) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [宁波市英伦国际学校](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=9) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [宁波市鄞州职业教育中心学校迁建项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=10) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [中国农业银行股份有限公司宁波市分行新建分行营业部营业用房和科技、运营等生产性用房项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=10) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [海曙中心小学雅戈尔校区（暂名）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=11) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [海曙区姚丰学校新建工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=12) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [温州南站站前F17a地块工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=13) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [瑞安市体育馆项目三期工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=13) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [浙南海洋经济总部大厦](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=14) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [中央绿轴区D-34b地块、D-34a地块地下空间及水下通道](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=15) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [虹桥镇第一小学新城校区一期项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=16) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [温州市龙湾区瑶溪南新一小工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=17) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [湖州市滨湖高中（暂定名）工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=17) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [妙喜精舍度假酒店项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=18) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [南浔锦绣小学（高铁新城校区）项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=18) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [浙江泰仑电力集团有限责任公司综合基地建设项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=18) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [织东ZD-05-01-13-1号B地块（珍贝艺术馆）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=19) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [德清县凤栖小学工程（教学楼、行政楼、报告厅、风雨操场、食堂、门卫及地下室）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=20) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [新南浔高中建设项目一期](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=20) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [湖州市爱山小学教育集团奥体校区改扩建工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=20) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [德清县秋山中学新建工程（教学楼，行政楼，食堂，门卫及宣传廊，体育馆、看台及艺术楼，地下室）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=21) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [爱山小学凤西校区项目（教学楼、行政楼、食堂、风雨操场、门卫1、门卫2、地下室）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=21) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [桐昆集团总部大楼项目（一期）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=22) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [仰山小学扩建工程项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=22) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [新建长安镇初级中学聆涛校区项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=22) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [实验中学海兴校区新建工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=23) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [桐乡市综合信息指挥中心](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=24) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [新建实验小学南校区项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=24) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [嘉兴市南湖城市建设投资集团有限公司城东教育用房（一标段）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=24) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [桐乡·乌镇互联网培训中心（暂名）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=24) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [嘉善县第二人民医院迁建项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=25) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [平湖市当湖教育服务中心工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=25) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [秀洲区高照实验学校（浙师大秀洲国家高新区教育集团西校区一期工程）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=25) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [绍兴国际会展中心一期B区工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=27) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [青藤书屋周边综合保护项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=28) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [诸暨数字安防产业园（1-5#楼、1#、2#连廊、开闭所、地下室）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=28) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [金华亚运分村项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=30) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [武义县文化中心项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=31) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [浙中公铁联运港南站区块一期工程配套服务区项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=32) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [武义县北岭小学（含培智学校）新建工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=32) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [永康市粮食储备中心建设项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=32) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [金义中心幼儿园项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=33) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [婺城二中新建工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=33) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [磐安农商行总部大楼工程项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=34) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [衢州市体育中心工程——体育场及附属设施](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=35) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [开化县凤凰广场文旅商业综合体项目金融大楼工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=35) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [长峙岛CZ-c-10地块住宅项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=36) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [舟山金塘李园酒店](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=36) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [台州市委党校迁建工程（施工总承包）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=37) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [温岭市公安局城南派出所、交警中队营房新建工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=37) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [黄岩智能模具小镇客厅工程（施工总承包）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=38) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [台州中央创新区人才社区（聚英家园）一期工程西地块EPC工程总承包](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=39) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [崇和大厦](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=39) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [浙江夜视丽年产1500万平方米反光材料项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=40) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [大洋路与灯塔街东南侧DDDN-3地块项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=40) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [丽水二中艺术教学大楼工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=40) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [青田县体育中心](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=41) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [江南大道地面道路拓宽改造工程（东信大道-西兴立交）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=42) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [杭州市博奥隧道（原名青年路过江隧道）工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=42) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [滨盛路-钱江二路（七甲路～之江西路）工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=43) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [杭州地铁10号线一期工程（学院路站～仁和车辆段）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=44) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [杭州地铁3号线一期工程（华丰路站～星桥车辆段）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=45) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [庆元大道（天童南路-鄞州大道）工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=47) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [温州市滨江商务区蒲州（中）片区市政工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=49) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [高新区通航产业园启航路西延（西大港向西）工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=49) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [德清县莫舞路南延工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=49) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [桐乡市城市污水处理厂整合工程（一期）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=49) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [嘉兴经济技术开发区槜李路（创新路～开禧路）道路新建工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=50) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [楞港路（河南西路-枣园西路）工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=50) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [绍兴市越东路及南延段（杭甬高速-绍诸高速平水口）智慧快速路工程（杭甬高速至二环南路以北）Ⅰ标段（除涉铁段）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=51) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [机场路立交化改造工程一阶段（K0+620-K1+340段、K1+340-K3+120段）土建工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=51) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [荷一路过江通道工程（隧道及管理用房施工）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=52) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [衢州市高铁新城地下综合管廊建设工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=52) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [台州市高铁新区下穿杭绍台铁路一期道路工程（EPC）工程总承包](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=53) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [慈溪中科众茂环保热电有限公司炉排炉工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=60) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [中广核嵊泗5#、6#海上风电工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=61) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [临平老城区有机更新一期工程（临平山西侧部分地块改造提升工程）设计采购施工（EPC）总承包项目建筑安装工程施工标段二](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=62) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [金海园区绿化景观工程EPC总承包](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=62) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [320国道嘉善段两侧绿化提升工程总承包](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=63) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [古渡公园设计施工一体化项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=63) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [西塘镇华联中心社区公寓房三期城中村改造项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/00d672413db548eb9a9d39bf7bd4261f.pdf#page=64) · 工程监理 · 2023年度浙江省建设工程钱江杯（优质工程）名单
+- [之江第一小学](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=1) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [浙江省公安特警、警卫训练基地建设工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=3) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [余杭智能电网产业基地项目B区块（浙江省电力公司电力器材试验研究用房）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=4) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [彭埠单元A33-08地块30班中学](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=4) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [中电海康集团总部基地建设项目（1-A、1-B、1-C、1-D、1-E、1-H、2-F、2-G、门卫、集中式地下室）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=4) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [浙江大学紫金港校区西区理工农组团（三期）-材化大楼、动物中心工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=5) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [杭州东部湾体育公园-亚运轮滑馆、训练馆配套服务用房](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=6) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [杭政储出【2017】70号地块商业、商务用房项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=6) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [中国电信浙江创新园（西区）A组团](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=6) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [北支江水上运动中心项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=7) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [祥符单元GS0905-A33-08地块九年一贯制学校及社会停车库（二期）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=8) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [杭政工出【2017】2号地块（云谷园区）项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=8) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [宁波诺丁汉大学图书馆及学习中心项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=9) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [大庆北路地段配套学校（二期）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=10) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [宁波市职业技术教育中心学校（荷池校区）改扩建项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=11) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [庄市中心学校迁建工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=11) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [苍南县委党校（温州市委党校苍南分校）一期工程（综合楼、教学楼、宿舍楼、门卫）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=12) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [温州经济技术开发区金海（丁山）第一小学北校区工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=14) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [温州华廷国际大酒店建设工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=15) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [温州市滨江商务区CBD片区13-08地块（温银大厦）建设工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=15) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [苍南县马站旅游集散中心项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=15) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [瑞安市东新产城道路PPP项目（清泉路、祥和大道、汀田镇府路）工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=16) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [湖州毘山中学（暂定名）工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=16) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [湖州市城市规划展览馆—建安工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=16) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [德清县公安局业务技术用房暨社会应急联动中心用房及德清县五里牌商务综合楼工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=17) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [湖州市大学生创新创业中心](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=17) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [长兴县人民医院改扩建工程二期住院综合楼项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=19) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [蜀山单元HD-03-04-02C地块幼儿园建设项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=19) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [湖州市湖东分区HD-02-01-01C地块项目（二期）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=20) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [学宫兜地块开发建设项目（望园）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=20) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [莫干山世界外国语中学新建工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=20) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [嘉兴市文化艺术中心](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=20) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [新建桃园幼儿园北湖园（社发代建）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=21) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [马桥中心小学改扩建二期工程项目（社发代建）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=22) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [桐乡市第二人民医院改扩建工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=22) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [清华大学附属中学嘉兴学校·初中部](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=23) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [新建许村中心卫生院项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=23) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [嘉善县第二实验小学西校区（暂名）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=23) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [嘉兴诺德安达双语学校](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=24) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [北师大嘉兴附中迁建工程综合区项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=24) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [金华市社会福利中心二期项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=24) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [金华市金东实验二小（新东孝小学）新建工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=25) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [东阳市妇幼保健院保健楼建设项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=25) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [永康市大司巷小学迁建工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=25) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [永康市城北初中扩改建工程（二期）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=26) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [金东区商务中心项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=26) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [金华新东方国际学校](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=26) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [武义县博物馆、规划展示馆项目BT工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=27) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [龙游县金融中心西地块（金融中心西地块商务用房项目）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=28) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [台州医院新院区项目（2#医疗综合楼、3#能源综合楼）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=30) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [北大附中台州飞龙湖学校项目（一期）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=30) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [台州宏创电力集团生产基地项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=31) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [国宾台](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=31) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [路桥区档案馆](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=32) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [鑫融大厦](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=32) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [丽水市中心医院内科病房大楼项目A区](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=33) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [缙云县档案馆新馆建设工程PPP项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=33) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [瑞丰银行大楼](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=34) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [大禹陵景区（公祭典礼）提升项目二期](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=34) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [浙江医药股份有限公司质检系列车间项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=34) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [华舍中学改扩建工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=36) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [绍兴枫桥学院](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=36) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [新昌县人民医院提升工程一期综合大楼](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=36) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [富阳区银湖水厂一期工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=36) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [大毛坞—仁和大道供水管道工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=37) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [之江实验室一期—文一西路工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=38) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [机场快速路南延南段（绕城高速-岳林东路）工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=39) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [湖州市东部新区污水处理厂二期工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=41) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [安吉县“两山”绿道建设工程（一期）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=41) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [甪里街延伸段贯通完善工程（二标）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=42) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [水月亭路（文苑路~海宁大道）项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=42) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [金华市婺城新城区双溪西路西延道路工程-Ⅰ标段](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=43) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [开化县城华快速路朝阳段（K0+000-K0+660）建设工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=43) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [天台县始丰湖工程（月桥工程）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=43) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [嘉兴市域外配水工程（杭州方向）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=47) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [宵井村杭派民居建设项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/af41843402844332ac9684aa64948529.pdf#page=54) · 工程监理 · 2022年度浙江省建设工程钱江杯（优质工程）公示名单
+- [杭政储出【2011】37号地块商业办公用房兼容公交用地项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=2) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [江干区牛田单元R22-04地块小学](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=2) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [浙江省人民医院2号楼](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=3) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [萧政储出[2016]18号地块居住（含配套商业）项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=3) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [祥符单元GS0905-A33-08九年一贯制学校及社会停车库（一期）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=4) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [浙江空港培训服务咨询有限公司航空产学研基地](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=4) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [杭政储出［2016］11号地块商务（集团总部）用房工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=5) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [江干区牛田单元R21-22地块农转非居民拆迁安置房](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=5) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [余姚市第二人民医院迁建工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=9) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [显微镜及光学元器件产研基地建设项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=9) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [宁海县城西文化产业区提升工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=10) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [中国工商银行苍南支行建设工程项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=12) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [温州商学院三期工程一阶段（学生宿舍F1、F2、F3号楼）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=12) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [苍南县县城新区实验学校（小学部）工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=13) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [温州机场新建货运区及生产辅助设施工程III标段（综合业务用房、单身宿舍及值班公寓）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=13) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [温州市瓯江口新区医院（三甲综合医院）建设工程一期](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=14) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [滨湖西单元TH-03-02-01F地块和TH-03-02-02A地块开发建设项目（湖州市小梅山宾馆项目）工程总承包项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=14) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [浙北医学中心（湖州市中心医院迁建工程）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=15) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [湖州市老年大学新建工程（一期）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=15) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [湖州市市北小学（暂定名）工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=15) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [新建海宁经济开发区实验小学（原迎丰小学）工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=17) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [嘉兴市南湖区法院检察院专业技术用房建设项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=18) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [嘉善县第一人民医院迁建工程二期项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=18) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [新建鹃湖区块幼儿园（暂定名）工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=18) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [桐乡市“互联网之光”博览会展馆扩建（一期）建设项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=19) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [凤凰创新园（一期）暨年产150台智能化无人潜水器新建项目科研楼](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=19) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [永康市花川学校](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=21) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [金华多湖初中迁建工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=21) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [金华信息经济产业园（一期）项目Ⅰ、Ⅱ标段（1#～5#楼）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=21) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [永康市人民法院诉讼服务中心建设工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=22) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [金义中心小学新建工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=23) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [衢州市妇幼保健院1#-9#楼、地下室](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=23) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [衢州市综合客运枢纽项目建筑工程施工总承包](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=23) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [长峙岛CZ-a-2号地块一期工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=24) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [新城农副产品（批发）市场暨舟山市电子菜场工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=24) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [定海工业园区中小企业科技孵化基地建设项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=24) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [长峙岛CZ-a-1号地块项目Ⅱ标段工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=24) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [温岭市铁路新区泵业小镇技术中心、小镇客厅、泵业博物馆工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=25) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [浙江大经建设集团办公楼](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=25) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [浙江温岭农村合作银行城南支行综合楼工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=25) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [温岭市新河镇长屿小学迁建工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=26) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [浙江新东港药业股份有限公司年产30亿（片、粒）固体制剂技改项目研发车间（施工总承包）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=26) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [方远大饭店项目（施工总承包）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=27) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [景宁畲族自治县凤凰学校新建工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=27) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [丽水二中校园完整工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=28) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [丽水市中心医院停车楼及后勤楼项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=28) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [杭州市七格污水处理厂四期工程（一期）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=28) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [迎宾大道改造提升工程（沪杭高速以南段）一标段](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=29) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [温州市府东路（温州大道—东垟路）市政道路工程一阶段（月落垟路—东垟路）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=31) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [嘉兴市三元路（建国北路-东方路）建设工程（EPC）总承包](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=32) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [袍江新区群贤路（中兴大道-越兴路）改造工程III标](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=33) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [金华市婺江西路优化改造工程（婺州街至八一北街）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=33) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [衢州市盈川东路（西区－迎宾大道）工程－道路排水（含桥梁）工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=34) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [温岭市东部新区金塘中路市政道路工程（金墨桥-十四街）](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=34) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [温州市瓯海区梧田街道棚户区（城中村）改造工程（E-03地块）室外附属及景观绿化工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=40) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [望湖路二期东侧景观绿化工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=40) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [金华山新朝线生态修复项目设计及施工](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=41) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [永嘉县岩坦新区（一期）工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=41) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [柯城区七里乡新店村农民安置点项目](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=41) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [柯坪县普通高中建设项目-教学楼及行政楼](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=42) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [柯坪县普通高中建设项目-室外附属市政配套工程](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/221f854c5c634111911bfae9251b319f.pdf#page=42) · 工程监理 · 2021年度浙江省建设工程钱江杯（优质工程）名单
+- [舟山佛文化中心](https://www.cacem.com.cn/uploadfile/file/20231014/1697245712589242.pdf#page=13) · 工程监理 · 2022—2023年度第二批国家优质工程奖候选项目名单
+- [舟山佛文化中心](https://www.cacem.com.cn/uploadfile/file/20231014/1697245712589242.pdf#page=13) · 工程监理 · 2022—2023年度第二批国家优质工程奖候选项目名单
+- [浙江丽水丽西500千伏变电站工程](https://www.cacem.com.cn/uploadfile/file/20231014/1697245712589242.pdf#page=22) · 工程监理 · 2022—2023年度第二批国家优质工程奖候选项目名单
+- [绍兴市城市轨道交通1号线主线工程](https://www.cacem.com.cn/uploadfile/file/20231014/1697245712589242.pdf#page=27) · 工程监理 · 2022—2023年度第二批国家优质工程奖候选项目名单
+- [绍兴市城市轨道交通1号线主线工程](https://www.cacem.com.cn/uploadfile/file/20231014/1697245712589242.pdf#page=27) · 工程监理 · 2022—2023年度第二批国家优质工程奖候选项目名单
+- [苏州市轨道交通5号线工程](https://www.cacem.com.cn/uploadfile/file/20231014/1697245712589242.pdf#page=40) · 工程监理 · 2022—2023年度第二批国家优质工程奖候选项目名单
+- [杭州地铁7号线工程](https://www.cacem.com.cn/uploadfile/file/20231014/1697245712589242.pdf#page=42) · 工程监理 · 2022—2023年度第二批国家优质工程奖候选项目名单
+- [江海大道东延（综艺集团东-扬子江路）工程](https://www.cacem.com.cn/uploadfile/file/20231014/1697245712589242.pdf#page=45) · 工程监理 · 2022—2023年度第二批国家优质工程奖候选项目名单
+- [平阳县第二人民医院迁建工程（二期）](https://www.cacem.com.cn/uploadfile/file/20231014/1697245712589242.pdf#page=56) · 工程监理 · 2022—2023年度第二批国家优质工程奖候选项目名单
+- [晋江市第二体育中心-运动员生活区](https://www.cacem.com.cn/uploadfile/file/20231014/1697245712589242.pdf#page=66) · 工程监理 · 2022—2023年度第二批国家优质工程奖候选项目名单
+- [巢湖市亚父路（巢湖南路-凤凰山路）工程](https://www.cacem.com.cn/uploadfile/file/20231014/1697245712589242.pdf#page=74) · 工程监理 · 2022—2023年度第二批国家优质工程奖候选项目名单
+- [南通大剧院](https://www.cacem.com.cn/uploadfile/file/20231014/1697245712589242.pdf#page=79) · 工程监理 · 2022—2023年度第二批国家优质工程奖候选项目名单
+- [南宁市轨道交通5号线一期工程](https://www.cacem.com.cn/uploadfile/file/20231014/1697245712589242.pdf#page=81) · 工程监理 · 2022—2023年度第二批国家优质工程奖候选项目名单
+- [±420千伏渝鄂背靠背直流联网工程](https://infosharingp2-oss.camet.org.cn/resources/manual/2024/09/02/586267971584069.pdf#page=2) · 工程监理 · 2020—2021年度第一批国家优质工程奖入选工程名单
+- [国电舟山普陀6号海上风电场2区工程](https://infosharingp2-oss.camet.org.cn/resources/manual/2024/09/02/586267971584069.pdf#page=3) · 工程监理 · 2020—2021年度第一批国家优质工程奖入选工程名单
+- [江滨500kV变电站工程](https://infosharingp2-oss.camet.org.cn/resources/manual/2024/09/02/586267971584069.pdf#page=16) · 工程监理 · 2020—2021年度第一批国家优质工程奖入选工程名单
+- [深圳抽水蓄能电站](https://infosharingp2-oss.camet.org.cn/resources/manual/2024/09/02/586267971584069.pdf#page=18) · 工程监理 · 2020—2021年度第一批国家优质工程奖入选工程名单
+- [盐城南洋机场T2航站楼及配套工程、航站区道路工程](https://infosharingp2-oss.camet.org.cn/resources/manual/2024/09/02/586267971584069.pdf#page=56) · 工程监理 · 2020—2021年度第一批国家优质工程奖入选工程名单
+- [新融大厦](https://infosharingp2-oss.camet.org.cn/resources/manual/2024/09/02/586267971584069.pdf#page=61) · 工程监理 · 2020—2021年度第一批国家优质工程奖入选工程名单
+- [浙江省交通规划设计研究院有限公司科研办公大楼](https://infosharingp2-oss.camet.org.cn/resources/manual/2024/09/02/586267971584069.pdf#page=61) · 工程监理 · 2020—2021年度第一批国家优质工程奖入选工程名单
+- [杭政储出【2013】73号（下城区灯塔单元C6—D12）地块科研大楼项目](https://infosharingp2-oss.camet.org.cn/resources/manual/2024/09/02/586267971584069.pdf#page=61) · 工程监理 · 2020—2021年度第一批国家优质工程奖入选工程名单
+- [缙云县人民医院迁建工程](https://infosharingp2-oss.camet.org.cn/resources/manual/2024/09/02/586267971584069.pdf#page=62) · 工程监理 · 2020—2021年度第一批国家优质工程奖入选工程名单
+- [中央绿轴小学建设工程](https://infosharingp2-oss.camet.org.cn/resources/manual/2024/09/02/586267971584069.pdf#page=62) · 工程监理 · 2020—2021年度第一批国家优质工程奖入选工程名单
+- [宁波市杭州湾医院工程](https://infosharingp2-oss.camet.org.cn/resources/manual/2024/09/02/586267971584069.pdf#page=63) · 工程监理 · 2020—2021年度第一批国家优质工程奖入选工程名单
+- [宁波市东部新城A2—26#地块工程（交通银行股份有限公司宁波分行新大楼）](https://infosharingp2-oss.camet.org.cn/resources/manual/2024/09/02/586267971584069.pdf#page=63) · 工程监理 · 2020—2021年度第一批国家优质工程奖入选工程名单
+- [东营奥体中心项目游泳馆工程](https://infosharingp2-oss.camet.org.cn/resources/manual/2024/09/02/586267971584069.pdf#page=67) · 工程监理 · 2020—2021年度第一批国家优质工程奖入选工程名单
+- [镇海炼化7万吨/年硫磺回收装置](https://www.zecsma.com/councilmembers.html) · 工程监理 · 装置产能 7万吨/年 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
+- [镇海炼化100万吨/年乙烯工程](https://www.zecsma.com/councilmembers.html) · 工程监理 · 装置产能 100万吨/年 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
+- [泽民小学东侧公共租赁房工程](https://www.zecsma.com/councilmembers.html) · 工程监理 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
+- [中国石化镇海炼化分公司档案信息楼工程](https://www.zecsma.com/councilmembers.html) · 工程监理 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
+- [鄞州人民医院东院区项目](https://www.zecsma.com/councilmembers.html) · 工程监理 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
+- [鄞州区高桥镇高峰村2号商业A地块项目](https://www.zecsma.com/councilmembers.html) · 工程监理 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
+- [高桥商会大厦](https://www.zecsma.com/councilmembers.html) · 工程监理 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
+- [听海路（太河路-紫阳路）改造工程](https://www.zecsma.com/councilmembers.html) · 工程监理 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
+- [五洲国际商贸城（南区）](https://www.zecsma.com/councilmembers.html) · 工程监理 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
+- [中国鞋都·瑞安鞋业国际商贸城工程](https://www.zecsma.com/councilmembers.html) · 工程监理 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
+- [泰顺县农村信用合作联社总部大楼](https://www.zecsma.com/councilmembers.html) · 工程监理 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
+- [瑞安市塘下镇国泰路（锦湖飞地凤都六路至罗凤西路段）道路工程](https://www.zecsma.com/councilmembers.html) · 工程监理 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
+- [瑞安市塘下镇域范围内截污纳管（三期）鲍田片区工程PPP项目](https://www.zecsma.com/councilmembers.html) · 工程监理 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
+- [临海市背街小巷整治提升工程EPC项目](https://www.zecsma.com/councilmembers.html) · 工程监理 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
+- [古城街道中心幼儿园教学楼工程](https://www.zecsma.com/councilmembers.html) · 工程监理 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
+- [浙江四兄绳业有限公司年产35000吨绳索项目厂房工程](https://www.zecsma.com/councilmembers.html) · 工程监理 · 设计年产量 35000吨绳索 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
+- [黄岩区西江小学改扩建工程](https://www.zecsma.com/councilmembers.html) · 工程监理 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
+- [上虞博物馆异地新建工程](https://www.zecsma.com/councilmembers.html) · 工程监理 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
+- [临海市北固山截洪工程（EPC工程总承包）](https://www.zecsma.com/councilmembers.html) · 工程监理 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
+- [坞根镇士高佳苑](https://www.zecsma.com/councilmembers.html) · 工程监理 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
+- [温岭市石桥头镇SQ060102地块工程（金桥华庭）](https://www.zecsma.com/councilmembers.html) · 工程监理 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
+- [温岭市太平街道TP050308工程](https://www.zecsma.com/councilmembers.html) · 工程监理 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
+- [岱山县东方壹品住宅小区](https://www.zecsma.com/councilmembers.html) · 工程监理 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
+- [岱山县交通（航运）综合业务大楼工程](https://www.zecsma.com/councilmembers.html) · 工程监理 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
+- [岱山县第一人民医院医技综合楼工程](https://www.zecsma.com/councilmembers.html) · 工程监理 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
+- [岱山县长剑大道](https://www.zecsma.com/councilmembers.html) · 工程监理 · 浙江省全过程工程咨询与监理管理协会·理事单位简介
